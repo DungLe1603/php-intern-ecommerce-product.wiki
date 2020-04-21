@@ -82,15 +82,7 @@ ssh-rsa
 <SSH_Private_key>
 -----END RSA PRIVATE KEY-----
 ```
-* Add public key of VPS to configure Github account to use SSH remote
-  - Open the repository
-  -> Setting
-  -> Deploy key
-  -> Add Deploy key: Fill out your public key and click `Add key`
-```
-ssh-rsa
-<vps_ssh_key>
-```
+
 * Add key fingerprint to config.yml to deploy over SSH key
 ```
 - add_ssh_keys:

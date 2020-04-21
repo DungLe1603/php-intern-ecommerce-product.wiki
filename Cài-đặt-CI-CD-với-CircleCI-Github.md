@@ -111,6 +111,6 @@ Private key có định dạng:
             - "--:--:--:--:--:--:--:--:--:--:--"
 ```
 
-### 6. Chú ý
+### 5. Chú ý
 * Sử dụng SSH key không mật khẩu để cấu hình
 * Sử dụng SSH remote của Github Để tránh yêu cầu tên đăng nhập và mật khẩu.

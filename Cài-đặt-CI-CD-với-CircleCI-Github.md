@@ -111,23 +111,6 @@ Private key có định dạng:
             - "--:--:--:--:--:--:--:--:--:--:--"
 ```
 
-### 5. Cấp quyền truy cập từ Github
-  * Tạo ssh key trên máy chủ vps
-
-    Cách tạo tương tự trên máy cá nhân
-  * Thêm `Private key` vào Github:
-
-    Truy cập vào dự án cần cấu hình trên Github
-     -> Vào `Setting`
-     -> Chọn `Deploy key`
-     -> Thêm _Public key_ vào và lưu lại
-
-Public key có định dạng:
-```
-ssh-rsa
-<vps_ssh_key>
-```
-
 ### 6. Chú ý
 * Sử dụng SSH key không mật khẩu để cấu hình
 * Sử dụng SSH remote của Github Để tránh yêu cầu tên đăng nhập và mật khẩu.
